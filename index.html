@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ShahG Mobile Store</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header>
+    <h1>ShahG Mobile Store</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#mobiles">Mobiles</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section id="home" class="home">
+    <h2>Welcome to ShahG</h2>
+    <p>Premium Android Smartphones in Peshawar</p>
+    <button onclick="scrollToMobiles()">Explore Mobiles</button>
+</section>
+
+<!-- MOBILES SECTION -->
+<section id="mobiles" class="products">
+    <h2>Android Mobiles Available</h2>
+    <h3 id="productCount"></h3>
+    <div class="container">
+
+        <!-- INFINIX -->
+        <div class="card">
+            <img src="images/infinix-hot40.png" alt="Infinix Hot 40" />
+            <h3>Infinix Hot 40</h3>
+            <p class="price">Rs. 27,999</p>
+        </div>
+        <div class="card">
+            <img src="images/infinix-note30.png" alt="Infinix Note 30" />
+            <h3>Infinix Note 30</h3>
+            <p class="price">Rs. 31,499</p>
+        </div>
+        <div class="card">
+            <img src="images/infinix-smart8.png" alt="Infinix Smart 8" />
+            <h3>Infinix Smart 8</h3>
+            <p class="price">Rs. 18,999</p>
+        </div>
+
+        <!-- OPPO -->
+        <div class="card">
+            <img src="images/oppo-a38.png" alt="Oppo A38" />
+            <h3>Oppo A38</h3>
+            <p class="price">Rs. 21,999</p>
+        </div>
+        <div class="card">
+            <img src="images/oppo-a58.png" alt="Oppo A58" />
+            <h3>Oppo A58</h3>
+            <p class="price">Rs. 24,499</p>
+        </div>
+
+        <!-- REALME -->
+        <div class="card">
+            <img src="images/realme-c53.png" alt="Realme C53" />
+            <h3>Realme C53</h3>
+            <p class="price">Rs. 23,999</p>
+        </div>
+        <div class="card">
+            <img src="images/realme-note13.png" alt="Realme Note 13" />
+            <h3>Realme Note 13</h3>
+            <p class="price">Rs. 29,499</p>
+        </div>
+        <div class="card">
+            <img src="images/realme-note50.png" alt="Realme Note 50" />
+            <h3>Realme Note 50</h3>
+            <p class="price">Rs. 39,999</p>
+        </div>
+
+        <!-- REDMI -->
+        <div class="card">
+            <img src="images/redmi-13c.png" alt="Redmi 13C" />
+            <h3>Redmi 13C</h3>
+            <p class="price">Rs. 15,499</p>
+        </div>
+        <div class="card">
+            <img src="images/redmi-note13.png" alt="Redmi Note 13" />
+            <h3>Redmi Note 13</h3>
+            <p class="price">Rs. 28,499</p>
+        </div>
+
+        <!-- SAMSUNG -->
+        <div class="card">
+            <img src="images/samsung-a05.png" alt="Samsung Galaxy A05" />
+            <h3>Samsung Galaxy A05</h3>
+            <p class="price">Rs. 20,999</p>
+        </div>
+        <div class="card">
+            <img src="images/samsung-a15.png" alt="Samsung Galaxy A15" />
+            <h3>Samsung Galaxy A15</h3>
+            <p class="price">Rs. 25,499</p>
+        </div>
+        <div class="card">
+            <img src="images/samsung-a25.png" alt="Samsung Galaxy A25" />
+            <h3>Samsung Galaxy A25</h3>
+            <p class="price">Rs. 30,999</p>
+        </div>
+
+        <!-- TECNO -->
+        <div class="card">
+            <img src="images/techno-camon20.png" alt="Tecno Camon 20" />
+            <h3>Tecno Camon 20</h3>
+            <p class="price">Rs. 26,999</p>
+        </div>
+        <div class="card">
+            <img src="images/techno-spark20.png" alt="Tecno Spark 20" />
+            <h3>Tecno Spark 20</h3>
+            <p class="price">Rs. 22,999</p>
+        </div>
+
+        <!-- VIVO -->
+        <div class="card">
+            <img src="images/vivo-y16.png" alt="Vivo Y16" />
+            <h3>Vivo Y16</h3>
+            <p class="price">Rs. 24,499</p>
+        </div>
+        <div class="card">
+            <img src="images/vivo-y27.png" alt="Vivo Y27" />
+            <h3>Vivo Y27</h3>
+            <p class="price">Rs. 29,999</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2>About ShahG</h2>
+    <p>
+        ShahG Mobile Store provides genuine Android smartphones
+        with best prices and trusted service in Peshawar.
+        Customer satisfaction is our top priority.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Location: Urmar Payan Peshawar</p>
+    <p>📞 Phone: +92-3129943772</p>
+    <p>📧 Email: zk247911@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 ShahG Mobile Store</p>
+</footer>
+
+<script>
+function scrollToMobiles() {
+    document.getElementById("mobiles").scrollIntoView({behavior:"smooth"});
+}
+</script>
+<button id="themeToggle" 
+style="position:fixed; bottom:20px; right:20px; padding:10px 15px; 
+background:#ffd700; color:black; border:none; border-radius:50px; cursor:pointer;">
+🌙
+</button>
+<script>
+// Theme Toggle
+const toggleBtn = document.getElementById("themeToggle");
+let darkMode = true;
+
+toggleBtn.addEventListener("click", () => {
+    if (darkMode) {
+        document.body.style.background = "linear-gradient(135deg, #ffffff, #dddddd)";
+        document.body.style.color = "black";
+        toggleBtn.innerHTML = "☀️";
+    } else {
+        document.body.style.background = "linear-gradient(135deg, #000000, #111111, #1a1a1a)";
+        document.body.style.color = "white";
+        toggleBtn.innerHTML = "🌙";
+    }
+    darkMode = !darkMode;
+});
+</script>
+<script>
+// Click Sound Effect
+const clickSound = new Audio("https://www.soundjay.com/buttons/sounds/button-16.mp3");
+
+document.querySelectorAll(".card").forEach(card => {
+    card.addEventListener("click", () => {
+        clickSound.play();
+    });
+});
+</script>
+
+</body>
+</html>
